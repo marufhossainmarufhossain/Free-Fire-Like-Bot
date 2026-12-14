@@ -273,7 +273,7 @@ def help_command(message):
             f"🆘 `/help` - Show this help menu\n\n"
             f"👑 *Owner Commands:*\n"
             f"📈 `/remain` - Show all users' usage & stats\n\n"
-            f"📞 *Support:* {@maruf_mh_0}"
+            f"📞 *Support:* {OWNER_ID}"
         )
         bot.reply_to(message, help_text, parse_mode="Markdown")
         return
@@ -292,7 +292,7 @@ def help_command(message):
         f"🧑‍💻 `/like <region> <uid>` - Send likes to Free Fire UID\n"
         f"🔰 `/start` - Start or verify\n"
         f"🆘 `/help` - Show this help menu\n\n"
-        f"📞 *Support:* {@maruf_mh_0}\n"
+        f"📞 *Support:* {OWNER_ID}\n"
         f"🔗 Join our channels for updates!"
     )
     bot.reply_to(message, help_text, parse_mode="Markdown")

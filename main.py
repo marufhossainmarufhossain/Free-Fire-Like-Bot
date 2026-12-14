@@ -199,7 +199,6 @@ def process_like(message, region, uid):
 
     if not isinstance(response, dict) or response.get("status") != 1:
         try:
-            markup.add(InlineKeyboardButton("লাইক কিনুন 🌐", url="https://freefire.unaux.com"))
             bot.edit_message_text(
                 chat_id=processing_msg.chat.id,
                 message_id=processing_msg.message_id,

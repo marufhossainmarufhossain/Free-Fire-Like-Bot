@@ -72,9 +72,9 @@ def is_user_in_channel(user_id):
 
 
 def call_api(region, uid):
-    url = f"https://your-free-fire-like-api-domain/like?uid={uid}&server_name={region}"
+    url = f"https://marufmh-api-freefire.onrender.com/like?uid={uid}&server_name={region}"
     try:
-        response = requests.get(url, timeout=20)
+        response = requests.get(url, timeout=20, headers={"X-API-Key":"SUMU"})
         if response.status_code != 200:
             return {"⚠️Invalid": " Maximum likes reached for today. Please try again tomorrow."}
         return response.json()

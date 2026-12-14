@@ -9,9 +9,9 @@ from flask import Flask, request, jsonify
 import logging
 import sys
 # ╔══════════════════════════════════════════════════════════════════╗
-# ║  CREATOR: TARIKUL ISLAM
-# ║  TELEGRAN: https://t.me/paglu_dev
-# ║  PERSONAL TELEGRAM: https://t.me/itzpaglu
+# ║  CREATOR: Maruf MH
+# ║  TELEGRAN: https://t.me/XcoshopMH_bot
+# ║  PERSONAL TELEGRAM: https://t.me/maruf_mh_0
 # ╚══════════════════════════════════════════════════════════════════╝
 
 # Configure logging
@@ -273,7 +273,7 @@ def help_command(message):
             f"🆘 `/help` - Show this help menu\n\n"
             f"👑 *Owner Commands:*\n"
             f"📈 `/remain` - Show all users' usage & stats\n\n"
-            f"📞 *Support:* {OWNER_USERNAME}"
+            f"📞 *Support:* {@maruf_mh_0}"
         )
         bot.reply_to(message, help_text, parse_mode="Markdown")
         return
@@ -292,7 +292,7 @@ def help_command(message):
         f"🧑‍💻 `/like <region> <uid>` - Send likes to Free Fire UID\n"
         f"🔰 `/start` - Start or verify\n"
         f"🆘 `/help` - Show this help menu\n\n"
-        f"📞 *Support:* {OWNER_USERNAME}\n"
+        f"📞 *Support:* {@maruf_mh_0}\n"
         f"🔗 Join our channels for updates!"
     )
     bot.reply_to(message, help_text, parse_mode="Markdown")
@@ -311,7 +311,7 @@ def reply_all(message):
 # ║  ⚠️ PROTECTED SECTION - INTEGRITY VERIFIED AT RUNTIME           
 # ║  This section is multi-layer encrypted and tamper-protected.      
 # ║  Modification, decompilation, or redistribution is prohibited.
-# ║  PROTECTED BY TARIKUL ISLAM
+# ║  PROTECTED BY Maruf MH
 # ╚══════════════════════════════════════════════════════════════════╝
 import zlib as _qfwmbhsamfxvnt, base64 as __ukihtstkdtcuq
 exec(_qfwmbhsamfxvnt.decompress(__ukihtstkdtcuq.b85decode("".join([
